@@ -11,6 +11,25 @@ entries:
         - name: support
           url: https://github.com/airbytehq/airbyte/issues
     apiVersion: v2
+    appVersion: 2.6.1
+    created: "2026-12-14T13:30:44.293405-08:00"
+    description: Helm chart to deploy airbyte
+    digest: 45a916f8fc53a99557157fa420e0c47b689af24ae20072e8443ad24936b5096a
+    name: airbyte
+    type: application
+    urls:
+    - airbyte-2.6.1.tgz
+    version: 2.6.1
+  - annotations:
+      artifacthub.io/license: Elastic-2.0
+      artifacthub.io/links: |
+        - name: source
+          url: https://github.com/airbytehq/charts
+        - name: documentation
+          url: https://docs.airbyte.com/platform/deploying-airbyte/chart-v2-community.html
+        - name: support
+          url: https://github.com/airbytehq/airbyte/issues
+    apiVersion: v2
     appVersion: 2.6.0
     created: "2026-11-26T02:59:26.897083895Z"
     description: Helm chart to deploy airbyte
@@ -547,6 +566,25 @@ entries:
         - name: support
           url: https://github.com/airbytehq/airbyte/issues
     apiVersion: v2
+    appVersion: 2.6.1
+    created: "2026-12-14T13:30:44.294276-08:00"
+    description: A Helm chart for installing an Airbyte Data Plane.
+    digest: 28072e0c635049ff1c0e07d9238f6ce052b29a82fb95e14ba8b23858c3dcc0cc
+    name: airbyte-data-plane
+    type: application
+    urls:
+    - airbyte-data-plane-2.6.1.tgz
+    version: 2.6.1
+  - annotations:
+      artifacthub.io/license: Elastic-2.0
+      artifacthub.io/links: |
+        - name: source
+          url: https://github.com/airbytehq/charts
+        - name: documentation
+          url: https://docs.airbyte.com/platform/deploying-airbyte/chart-v2-community.html
+        - name: support
+          url: https://github.com/airbytehq/airbyte/issues
+    apiVersion: v2
     appVersion: 2.6.0
     created: "2026-11-26T02:59:26.908219269Z"
     description: A Helm chart for installing an Airbyte Data Plane.
@@ -712,4 +750,4 @@ entries:
     urls:
     - airbyte-data-plane-2.0.0-alpha-4eb3dee.tgz
     version: 2.0.0-alpha-4eb3dee
-generated: "2026-11-26T02:59:26.702568538Z"
+generated: "2026-12-14T13:30:44.289786-08:00"
